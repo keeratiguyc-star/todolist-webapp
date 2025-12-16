@@ -1,4 +1,4 @@
-📝 MinimalDoo – To-Do List Web App
+📝 MinimalDo – To-Do List Web App
 
 A clean and minimal To-Do List web application built with **React (JavaScript)**  
 Designed with a focus on **clean code, smooth UX, and simple animations**.
